@@ -6,14 +6,20 @@ const education = [
   {
     institution: "KLE’s GH BCA College, Haveri",
     degree: "Bachelor of Computer Applications (BCA)",
+    year: "2023 - 2026",
+    description: "Haveri University | CGPA : 8.56",
   },
   {
-    degree: "SSLC",
-    institution: "Secondary School Education",
-    year: "Completed",
-    grade: "87.84%",
-    icon: Award,
-    highlight: false,
+    institution: "MRM PU College, Haveri",
+    degree: "PUC / Class 12 (PCMB)",
+    year: "2022",
+    description: "Score : 68.6%",
+  },
+  {
+    institution: "J P Rotary high School Haveri",
+    degree: "SSLC / Class 10",
+    year: "2020",
+    description: "Score : 87.84%",
   },
 ];
 
